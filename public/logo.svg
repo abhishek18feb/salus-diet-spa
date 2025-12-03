@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="90" fill="#e6f7f1" stroke="#2b7a78" stroke-width="8"/>
+  <path d="M100 40 C130 70, 130 130, 100 160 C70 130, 70 70, 100 40 Z" fill="#3cb371"/>
+  <rect x="95" y="65" width="10" height="70" rx="5" fill="#2b7a78"/>
+  <path d="M90 70 H110" stroke="#2b7a78" stroke-width="6" stroke-linecap="round"/>
+  <text x="100" y="185" font-family="Arial, sans-serif" font-size="28" fill="#2b7a78" text-anchor="middle" font-weight="bold">SalusDiet</text>
+</svg>
